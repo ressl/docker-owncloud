@@ -1,5 +1,8 @@
 safematix/docker-owncloud
 =======
+<!-- ressl-badges -->
+![Dockerfile](https://img.shields.io/badge/Dockerfile-384D54)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 [![Automated Build](http://img.shields.io/badge/automated-build-green.svg)](https://hub.docker.com/r/safematix/owncloud)
 [![GPLv3 Licensed](http://img.shields.io/badge/license-GPLv3-green.svg)](https://tldrlegal.com/license/gnu-general-public-license-v3-(gpl-3))

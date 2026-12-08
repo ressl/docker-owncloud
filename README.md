@@ -17,3 +17,11 @@ Then start any containers you want proxied with an redis link
 ## License
 
 This repo is released under the GPLv3 License. See the bundled LICENSE file for details.
+
+---
+
+<!-- ressl-footer -->
+**Robert Ressl** · [ressl.ch](https://ressl.ch) · [@ressl](https://github.com/ressl)
+
+If this project is useful to you, consider supporting development: [Buy Me a Coffee](https://buymeacoffee.com/ressl).
+

@@ -1,8 +1,10 @@
-safematix/docker-owncloud
-=======
+# ownCloud container
 
-[![Automated Build](http://img.shields.io/badge/automated-build-green.svg)](https://hub.docker.com/r/safematix/owncloud)
-[![GPLv3 Licensed](http://img.shields.io/badge/license-GPLv3-green.svg)](https://tldrlegal.com/license/gnu-general-public-license-v3-(gpl-3))
+A 2015 Docker image based on ownCloud 8.2.1.
+
+> **Archived.** This project is preserved for reference and is no longer maintained.
+
+The image and linked containers below reflect the original deployment. The commands are kept as historical examples.
 
 ### Usage
 
